@@ -1,11 +1,11 @@
 # My Project
 
-Welcom to my project! This repositry is a place to experimant with code and ideas.
+Welcome to my project! This repository is a place to experiment with code and ideas.
 
-## Getting Startd
+## Getting Started
 
-Clone this repo and expolre the files.
+Clone this repo and explore the files.
 
-## Contribuing
+## Contributing
 
-Feel free to open isues and pull requets.
+Feel free to open issues and pull requests.
